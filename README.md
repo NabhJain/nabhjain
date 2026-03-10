@@ -27,75 +27,56 @@ I build **real-world AI solutions** using **Machine Learning, NLP, Computer Visi
 
 ## 📌 Featured Projects
 
-Hi, I'm Nabh Jain
-
-Computer Engineering Student | AI/ML Enthusiast | Building Intelligent Systems
-
-I develop AI-powered applications, distributed ML systems, and data-driven automation tools.
-My work focuses on Agentic AI, Machine Learning, Federated Learning, and Intelligent Pipelines.
-
-Featured Projects
-Agentic AI Portfolio
-
+### 🤖 Agentic AI Portfolio
 AI-powered interactive portfolio assistant deployed on Hugging Face.
 
-Features:
+**Features**
+- LLM-powered conversational portfolio
+- Tool-calling system for user interactions
+- Contact capture and unknown query logging
+- Interactive UI built with Gradio
 
-LLM-powered conversational portfolio
+**Tech Stack**  
+Python • LLMs • Agentic AI • Gradio • Hugging Face  
 
-Tool-calling system for user interactions
+🔗 **Live Demo**  
+https://huggingface.co/spaces/nabh24/Agentic_Portfolio  
 
-Contact capture and unknown query logging
-
-Interactive UI built with Gradio
-
-Tech Stack:
-Python • LLMs • Agentic AI • Gradio • Hugging Face
-
-Live Demo:
-https://huggingface.co/spaces/nabh24/Agentic_Portfolio
-
-Repository:
+📂 **Repository**  
 https://github.com/NabhJain/agentic-portfolio
 
-E-DNA Pipeline
+---
 
+### 🧬 E-DNA Pipeline
 Bioinformatics pipeline for environmental DNA analysis and species identification.
 
-Features:
+**Features**
+- Automated sequence processing pipeline
+- BLAST-based taxonomic classification
+- Reference database integration
+- Scalable research workflow
 
-Automated sequence processing pipeline
+**Tech Stack**  
+Python • Bioinformatics • Data Processing • Pipeline Automation  
 
-BLAST-based taxonomic classification
-
-Reference database integration
-
-Scalable research workflow
-
-Tech Stack:
-Python • Bioinformatics • Data Processing • Pipeline Automation
-
-Repository:
+📂 **Repository**  
 https://github.com/NabhJain/E-DNA-Pipeline
 
-NeuroRoute: Swarm Intelligence for Edge AI
+---
 
+### 🚗 NeuroRoute: Swarm Intelligence for Edge AI
 AI framework for optimizing autonomous fleet routing using decentralized learning.
 
-Features:
+**Features**
+- Hybrid Swarm Intelligence + Federated Learning architecture
+- Simulation of 1,000+ driving scenarios
+- Optimization of eco-driving scores
+- Reduction of simulated carbon emissions and battery usage
 
-Hybrid Swarm Intelligence + Federated Learning architecture
+**Tech Stack**  
+Python • Federated Learning • Swarm Intelligence • Edge AI  
 
-Simulation of 1,000+ driving scenarios
-
-Optimization of eco-driving scores
-
-Reduction of simulated carbon emissions and battery usage
-
-Tech Stack:
-Python • Federated Learning • Swarm Intelligence • Edge AI
-
-Project Report:
+📄 **Project Report**  
 https://github.com/NabhJain/NeuroRoute-Swarm-EdgeAI
 
 ---

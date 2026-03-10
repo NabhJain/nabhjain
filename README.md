@@ -27,13 +27,76 @@ I build **real-world AI solutions** using **Machine Learning, NLP, Computer Visi
 
 ## 📌 Featured Projects
 
-### 📄 Long Document Summarizer
-NLP system to summarize large documents using Transformer-based models with performance evaluation.  
-**Tech:** Transformers, T5/BART, Text preprocessing
+Hi, I'm Nabh Jain
 
-### 📦 AI-driven Supply Chain Design (Pharma Logistics)
-Designed an AI architecture for pharmaceutical logistics including inventory forecasting, CO₂ emission analysis, and route optimization.  
-**Tech:** Forecasting, Optimization, Geospatial pipeline
+Computer Engineering Student | AI/ML Enthusiast | Building Intelligent Systems
+
+I develop AI-powered applications, distributed ML systems, and data-driven automation tools.
+My work focuses on Agentic AI, Machine Learning, Federated Learning, and Intelligent Pipelines.
+
+Featured Projects
+Agentic AI Portfolio
+
+AI-powered interactive portfolio assistant deployed on Hugging Face.
+
+Features:
+
+LLM-powered conversational portfolio
+
+Tool-calling system for user interactions
+
+Contact capture and unknown query logging
+
+Interactive UI built with Gradio
+
+Tech Stack:
+Python • LLMs • Agentic AI • Gradio • Hugging Face
+
+Live Demo:
+https://huggingface.co/spaces/nabh24/Agentic_Portfolio
+
+Repository:
+https://github.com/NabhJain/agentic-portfolio
+
+E-DNA Pipeline
+
+Bioinformatics pipeline for environmental DNA analysis and species identification.
+
+Features:
+
+Automated sequence processing pipeline
+
+BLAST-based taxonomic classification
+
+Reference database integration
+
+Scalable research workflow
+
+Tech Stack:
+Python • Bioinformatics • Data Processing • Pipeline Automation
+
+Repository:
+https://github.com/NabhJain/E-DNA-Pipeline
+
+NeuroRoute: Swarm Intelligence for Edge AI
+
+AI framework for optimizing autonomous fleet routing using decentralized learning.
+
+Features:
+
+Hybrid Swarm Intelligence + Federated Learning architecture
+
+Simulation of 1,000+ driving scenarios
+
+Optimization of eco-driving scores
+
+Reduction of simulated carbon emissions and battery usage
+
+Tech Stack:
+Python • Federated Learning • Swarm Intelligence • Edge AI
+
+Project Report:
+https://github.com/NabhJain/NeuroRoute-Swarm-EdgeAI
 
 ---
 
